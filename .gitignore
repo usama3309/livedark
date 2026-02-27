@@ -1,0 +1,34 @@
+# ========== UNITY GENERATED ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# ========== VISUAL STUDIO ==========
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# ========== RIDER ==========
+.idea/
+
+# ========== OS FILES ==========
+.DS_Store
+Thumbs.db
+
+# ========== UNITY MEMORY CAPTURES ==========
+*.memsnap
+*.memsnap.meta
+
+# ========== CRASH REPORTS ==========
+sysinfo.txt
